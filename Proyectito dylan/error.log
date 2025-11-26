@@ -1,0 +1,8 @@
+[Fri Feb 21 10:00:12.123456 2025] [core:error] [pid 1123] [client 192.168.1.10:53211] AH00126: Invalid URI in request GET /%%% HTTP/1.1
+[Fri Feb 21 10:01:44.452233 2025] [php7:error] [pid 1147] PHP Fatal error:  Uncaught Exception: Database connection failed in /var/www/html/login.php on line 52
+[Fri Feb 21 10:03:20.985001 2025] [authz_core:error] [pid 1199] [client 10.0.0.25:60044] AH01630: client denied by server configuration: /var/www/secret
+[Fri Feb 21 10:04:55.334533 2025] [mpm_prefork:notice] [pid 1020] AH00169: caught SIGTERM, shutting down
+[Fri Feb 21 10:05:02.887445 2025] [mpm_prefork:notice] [pid 1300] AH00163: Apache/2.4.57 (Unix) configured -- resuming normal operations
+[Fri Feb 21 10:05:03.112455 2025] [ssl:warn] [pid 1300] AH01906: RSA server certificate is a CA certificate (BasicConstraints: CA == TRUE !?)
+[Fri Feb 21 10:06:40.556921 2025] [rewrite:error] [pid 1366] [client 127.0.0.1:59877] AH00670: Options FollowSymLinks and SymLinksIfOwnerMatch are both off, so RewriteRule directive is forbidden due to security reasons
+[Fri Feb 21 10:08:12.112789 2025] [php7:warning] [pid 1440] PHP Warning:  file_get_contents(/tmp/test.txt): failed to open stream: No such file or directory in /var/www/html/page.php on line 22
